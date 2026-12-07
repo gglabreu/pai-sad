@@ -6,8 +6,10 @@ O PAI ajuda uma pessoa a decidir qual plano de dieta, treino e cardio seguir par
 
 ## Acesso
 
-- Link do protótipo: https://gglabreu.github.io/pai-sad/
+- Link do protótipo: https://SEU-USUARIO.github.io/pai-sad/
 - Perfis de demonstração: Marina, Rafael, Camila e Diego, escolhidos na tela de login
+- E-mail: `demo@pai.demo`
+- Senha: `demo1234`
 
 O login é apenas ilustrativo. Não há autenticação real, e qualquer entrada é aceita.
 
@@ -28,7 +30,7 @@ A fonte Roboto é carregada do Google Fonts. Sem internet, o sistema usa uma fon
 - **Painel**, com indicadores de peso, cintura, gordura e IMC coloridos conforme o objetivo, gráficos de evolução com regressão linear e um plano sugerido, que indica se o usuário deve manter ou trocar de objetivo.
 - **Plano e simulação**, onde o usuário informa objetivo, metas de peso e cintura, idade, treinos, cardio e passos disponíveis e alimentos por grupo. O sistema devolve cinco alternativas, do mais recomendado ao menos adequado, e para o plano escolhido mostra a dieta por refeição e a projeção semanal de 12 semanas a partir da última medida.
 - **Histórico**, com os gráficos de evolução, os registros de medidas e um formulário de novo registro.
-- **Metodologia**, com o modelo de decisão, a tabela de parâmetros com o fundamento de cada um e as referências.
+- **Metodologia**, com as etapas do modelo de decisão, a lista de parâmetros e a lista de referências. Cada item abre uma janela com a regra, o fundamento e as referências ligadas a ele, e a busca filtra tudo em tempo real.
 
 ## Funções analíticas e modelo de decisão
 
